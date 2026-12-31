@@ -6,12 +6,17 @@
 ======================================== */
 
 :root {
-  --ink: #202b2d;
-  --deep: #192b32;
-  --muted: #657477;
-  --paper: #f7f5ef;
-  --gold: #c7a56a;
-  --line: #ddd9cf;
+  /* Banner-inspired palette: midnight teal, antique gold, warm ivory */
+  --ink: #202a2d;
+  --deep: #142832;
+  --muted: #667579;
+  --paper: #f6f2e9;
+  --gold: #d2ad70;
+  --line: #ded6c7;
+
+  --deep-soft: #203943;
+  --ivory: #f2ecdf;
+  --gold-light: #e8cc98;
 
   --serif: 'Playfair Display', Georgia, serif;
   --sans: 'DM Sans', Arial, sans-serif;
@@ -110,7 +115,7 @@ button:focus-visible {
 }
 
 .primary-nav a {
-  color: #e9e7df;
+  color: var(--ivory);
 
   font-size: 12px;
   font-weight: 600;
@@ -193,7 +198,7 @@ button:focus-visible {
 .hero-overlay .eyebrow {
   margin: 0 0 28px;
 
-  color: #e5c58b;
+  color: var(--gold-light);
 
   font-size: 12px;
   font-weight: 700;
@@ -240,7 +245,7 @@ button:focus-visible {
 .hero-title-main {
   display: block;
 
-  color: #e7c078;
+  color: var(--gold-light);
 
   font-size: clamp(60px, 9vw, 112px);
   font-style: italic;
@@ -297,8 +302,8 @@ button:focus-visible {
 }
 
 .hero-banner .button-light:hover {
-  background: #f0d9a9;
-  border-color: #f0d9a9;
+  background: #ead3a6;
+  border-color: #ead3a6;
   color: var(--deep);
 }
 
@@ -397,7 +402,7 @@ button:focus-visible {
 
 .feature-band {
   padding: 76px 0;
-  background: #eae7de;
+  background: #eee8dc;
 }
 
 .feature-grid {
@@ -613,7 +618,7 @@ button:focus-visible {
   padding: 62px max(5vw, 24px) 22px;
 
   background: var(--deep);
-  color: #ecebe5;
+  color: var(--ivory);
 }
 
 .footer-inner {
@@ -633,7 +638,7 @@ button:focus-visible {
 
 .footer-brand p {
   max-width: 390px;
-  color: #b9c2bf;
+  color: #c1cbc8;
   font-size: 13px;
 }
 
@@ -658,7 +663,7 @@ button:focus-visible {
 }
 
 .footer-links a {
-  color: #e3e5df;
+  color: var(--ivory);
   font-size: 12px;
   text-decoration: none;
 }
@@ -678,7 +683,7 @@ button:focus-visible {
 
   border-top: 1px solid #ffffff2c;
 
-  color: #aeb9b7;
+  color: #c1c8c5;
   font-size: 11px;
 }
 
