@@ -945,3 +945,156 @@ button:focus-visible {
     background-size: 100% 100%;
   }
 }
+
+/* ========================================
+   17. CROSS-DEVICE RESPONSIVE SAFEGUARDS
+======================================== */
+
+/* Prevent long content and media from forcing horizontal scrolling. */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+}
+
+body {
+  overflow-wrap: break-word;
+}
+
+img,
+video,
+iframe,
+svg {
+  max-width: 100%;
+}
+
+img,
+video {
+  height: auto;
+}
+
+/* Keep the header usable before the full desktop navigation becomes cramped. */
+@media (min-width: 821px) and (max-width: 980px) {
+  .site-header {
+    padding-inline: 22px;
+    gap: 16px;
+  }
+
+  .brand {
+    max-width: 260px;
+    font-size: 13px;
+  }
+
+  .menu-toggle {
+    display: block;
+    flex: 0 0 auto;
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 14px 24px 24px;
+    background: var(--deep);
+  }
+
+  .primary-nav.is-open {
+    display: flex;
+  }
+
+  .primary-nav a {
+    padding: 13px 0;
+    border-top: 1px solid #ffffff20;
+  }
+}
+
+/* Reflow long contents and pagination rows on narrow tablets. */
+@media (min-width: 561px) and (max-width: 700px) {
+  .contents-list a {
+    grid-template-columns: 105px minmax(0, 1fr) 20px;
+    gap: 12px;
+  }
+
+  .chapter-name {
+    font-size: 18px;
+  }
+
+  .chapter-pagination {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    margin-inline: 18px;
+  }
+
+  .chapter-pagination .all-contents {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    text-align: center;
+  }
+
+  .chapter-pagination a:first-child {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .chapter-pagination a:last-child {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+
+/* Small phones: keep navigation, text, and footer comfortably within the viewport. */
+@media (max-width: 560px) {
+  .site-header {
+    padding-inline: 16px;
+    gap: 12px;
+  }
+
+  .brand {
+    min-width: 0;
+    max-width: calc(100% - 58px);
+    overflow-wrap: anywhere;
+  }
+
+  .content-width {
+    width: calc(100% - 32px);
+  }
+
+  .contents-list a {
+    grid-template-columns: minmax(72px, 86px) minmax(0, 1fr) 16px;
+  }
+
+  .chapter-name {
+    overflow-wrap: anywhere;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-bottom {
+    overflow-wrap: anywhere;
+  }
+
+  .hero-banner {
+    background-size: cover;
+  }
+}
+
+/* Respect reduced-motion settings. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
