@@ -1098,3 +1098,76 @@ video {
     animation-iteration-count: 1 !important;
   }
 }
+
+
+/* ========================================
+   18. VISITOR-FRIENDLY SITEMAP DESIGN
+======================================== */
+
+.sitemap-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: unset;
+}
+
+.sitemap-links li {
+  min-width: 0;
+  margin: 0;
+}
+
+.sitemap-links a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 62px;
+  padding: 15px 18px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  border-radius: 3px;
+  background: rgba(255, 255, 255, .58);
+  color: var(--deep);
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.sitemap-links a::after {
+  content: "↗";
+  flex: 0 0 auto;
+  color: #98713a;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+
+.sitemap-links a:hover {
+  border-color: var(--gold);
+  background: #fff;
+  transform: translateY(-2px);
+}
+
+.sitemap-links a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .sitemap-links {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .sitemap-links a {
+    min-height: 56px;
+    padding: 13px 15px;
+    font-size: 15px;
+  }
+}
