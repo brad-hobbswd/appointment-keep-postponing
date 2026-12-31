@@ -932,3 +932,16 @@ button:focus-visible {
     columns: 1;
   }
 }
+
+/* Keep the complete 3:1 artwork visible on tablet screens. */
+@media (min-width: 561px) and (max-width: 1100px) {
+  .hero-banner {
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 3 / 1;
+    padding: 0;
+    background-position: center;
+    background-size: 100% 100%;
+  }
+}
