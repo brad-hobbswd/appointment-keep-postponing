@@ -307,6 +307,25 @@ button:focus-visible {
   color: var(--deep);
 }
 
+
+.hero-action {
+  display: flex;
+  justify-content: center;
+  padding: 22px 20px 30px;
+  background: var(--surface, #f6f2e9);
+}
+
+.hero-action .button-light {
+  padding: 15px 28px;
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  color: var(--deep);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
 /* ========================================
    5. BUTTONS AND SHARED ELEMENTS
 ======================================== */
