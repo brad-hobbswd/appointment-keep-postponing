@@ -1,2 +1,896 @@
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
-:root{--ink:#202b2d;--deep:#192b32;--muted:#657477;--paper:#f7f5ef;--gold:#c7a56a;--line:#ddd9cf;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--max:1080px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.skip-link{position:absolute;left:-9999px;top:0;background:white;padding:10px;z-index:100}.skip-link:focus{left:12px}.site-header{min-height:78px;background:var(--deep);color:white;display:flex;align-items:center;justify-content:space-between;padding:18px max(5vw,24px);gap:28px;position:relative;z-index:5}.brand{font-family:var(--serif);font-size:15px;letter-spacing:.11em;text-decoration:none;line-height:1.35;max-width:310px}.primary-nav{display:flex;align-items:center;gap:23px}.primary-nav a{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#e9e7df}.primary-nav a:hover{color:var(--gold)}.menu-toggle{display:none;background:none;border:1px solid #647276;border-radius:3px;padding:9px}.menu-toggle span:not(.sr-only){display:block;width:22px;height:2px;background:white;margin:4px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.hero-banner{min-height:570px;position:relative;display:flex;align-items:center;background:linear-gradient(90deg,rgba(13,27,31,.88),rgba(13,27,31,.52)),url('../images/book-banner.jpg') center/cover no-repeat;background-color:#34474a;color:white;padding:75px max(8vw,28px)}.hero-overlay{max-width:680px}.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--gold);margin:0 0 18px}.hero-banner h1{font-family:var(--serif);font-size:clamp(44px,6vw,76px);line-height:1.08;font-weight:500;margin:0 0 22px}.hero-subtitle{font-family:var(--serif);font-size:21px;max-width:590px;line-height:1.5;color:#f1eee6;margin:0 0 32px}.banner-note{position:absolute;right:22px;bottom:14px;color:#fffa;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.button{display:inline-flex;align-items:center;justify-content:center;background:var(--deep);border:1px solid var(--deep);color:white;text-decoration:none;padding:13px 22px;font-size:11px;font-weight:700;letter-spacing:.11em;text-transform:uppercase}.button-light{background:var(--gold);border-color:var(--gold);color:#182b30}.content-width{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.intro-section{padding:100px 0 108px;max-width:820px}.intro-section h2,.feature-grid h2,.next-reading h2,.contents-lead h2{font-family:var(--serif);font-size:clamp(30px,4vw,46px);font-weight:500;line-height:1.2;margin:0 0 22px}.intro-section>p:not(.eyebrow),.feature-grid>p,.next-reading p,.contents-lead p{color:#566467;font-size:17px}.home-actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:30px}.text-link{font-weight:700;text-decoration:none;font-size:13px}.feature-band{background:#eae7de;padding:76px 0}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.next-reading{padding:80px 0;display:flex;justify-content:space-between;gap:35px;align-items:center}.page-hero,.reading-header{background:#eae7de;text-align:center;padding:75px 24px 68px}.page-hero h1,.reading-header h1{font-family:var(--serif);font-size:clamp(40px,5vw,62px);font-weight:500;line-height:1.12;margin:0;color:var(--deep)}.page-hero>p:last-child,.reading-subtitle{color:#59676a;margin:15px auto 0;max-width:650px}.contents-wrap{padding:72px 0 100px}.contents-lead{max-width:700px;margin:0 auto 46px;text-align:center}.contents-lead h2{font-size:35px}.contents-list{list-style:none;padding:0;margin:0 auto;max-width:850px;border-top:1px solid var(--line)}.contents-list li{border-bottom:1px solid var(--line)}.contents-list a{display:grid;grid-template-columns:130px 1fr 28px;align-items:center;gap:18px;text-decoration:none;padding:21px 10px}.contents-list a:hover{padding-left:18px;background:#efede6}.chapter-number{font-size:10px;letter-spacing:.16em;font-weight:700;color:#8e7853}.chapter-name{font-family:var(--serif);font-size:20px}.chapter-arrow{font-size:20px;color:#9b875f;text-align:right}.reading-subtitle{font-family:var(--serif);font-size:21px}.prose{max-width:760px;margin:0 auto;padding:66px 24px 50px;font-family:var(--serif);font-size:19px;line-height:1.95;color:#303b3d}.prose p{margin:0 0 1.45em}.prose a{color:#78613b;text-decoration-thickness:1px;text-underline-offset:3px}.prose ul{font-family:var(--sans);font-size:15px}.chapter-pagination{max-width:900px;margin:0 auto 90px;padding:23px 24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:15px}.chapter-pagination a{text-decoration:none}.chapter-pagination a:last-child{text-align:right}.chapter-pagination span{display:block;color:var(--muted);font-size:10px;letter-spacing:.13em;text-transform:uppercase}.chapter-pagination strong{font-size:13px}.all-contents{font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:#78613b}.site-footer{background:var(--deep);color:#ecebe5;padding:62px max(5vw,24px) 22px}.footer-inner{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:65px;padding-bottom:48px}.brand-footer{display:inline-block;max-width:350px}.footer-brand p{max-width:390px;color:#b9c2bf;font-size:13px}.footer-brand .footer-author{color:var(--gold)}.footer-nav h2{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--gold);margin:0 0 16px}.footer-links{display:grid;grid-template-columns:repeat(3,minmax(100px,1fr));gap:10px 18px}.footer-links a{font-size:12px;color:#e3e5df;text-decoration:none}.footer-links a:hover{color:var(--gold)}.footer-bottom{max-width:var(--max);margin:0 auto;border-top:1px solid #ffffff2c;padding-top:17px;display:flex;justify-content:space-between;gap:20px;color:#aeb9b7;font-size:11px}.footer-bottom a{text-decoration:none}.sitemap-links{columns:2;padding-left:20px}.sitemap-links li{margin:8px 0}@media(max-width:820px){.site-header{padding:16px 22px}.menu-toggle{display:block}.primary-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#192b32;padding:14px 24px 24px;align-items:stretch;flex-direction:column;gap:0}.primary-nav.is-open{display:flex}.primary-nav a{padding:13px 0;border-top:1px solid #ffffff20}.hero-banner{min-height:510px}.feature-grid{grid-template-columns:1fr;gap:16px}.next-reading{align-items:flex-start;flex-direction:column}.footer-inner{grid-template-columns:1fr;gap:32px}}@media(max-width:560px){.brand{font-size:12px;max-width:245px}.hero-banner{padding:62px 25px;min-height:470px}.hero-banner h1{font-size:44px}.hero-subtitle{font-size:18px}.intro-section{padding:72px 0}.content-width{width:min(var(--max),calc(100% - 38px))}.contents-list a{grid-template-columns:86px 1fr 18px;gap:10px;padding:17px 4px}.chapter-name{font-size:17px}.chapter-number{font-size:8px}.page-hero,.reading-header{padding:62px 20px}.prose{padding:45px 22px 35px;font-size:17px;line-height:1.85}.chapter-pagination{grid-template-columns:1fr 1fr;margin:0 18px 65px}.all-contents{grid-column:1/-1;grid-row:1;text-align:center;padding-bottom:8px}.chapter-pagination a:last-child{grid-column:2;grid-row:2}.footer-links{grid-template-columns:repeat(2,minmax(100px,1fr))}.footer-bottom{flex-direction:column}.sitemap-links{columns:1}}
+
+/* ========================================
+   1. DESIGN VARIABLES
+======================================== */
+
+:root {
+  --ink: #202b2d;
+  --deep: #192b32;
+  --muted: #657477;
+  --paper: #f7f5ef;
+  --gold: #c7a56a;
+  --line: #ddd9cf;
+
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'DM Sans', Arial, sans-serif;
+
+  --max: 1080px;
+}
+
+/* ========================================
+   2. GLOBAL STYLES
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.75;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* Accessibility */
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 10px;
+  background: white;
+}
+
+.skip-link:focus {
+  left: 12px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+/* ========================================
+   3. HEADER AND NAVIGATION
+======================================== */
+
+.site-header {
+  position: relative;
+  z-index: 5;
+
+  min-height: 78px;
+  padding: 18px max(5vw, 24px);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+
+  background: var(--deep);
+  color: white;
+}
+
+.brand {
+  max-width: 310px;
+
+  font-family: var(--serif);
+  font-size: 15px;
+  line-height: 1.35;
+  letter-spacing: .11em;
+
+  text-decoration: none;
+}
+
+.primary-nav {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+
+.primary-nav a {
+  color: #e9e7df;
+
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.primary-nav a:hover {
+  color: var(--gold);
+}
+
+/* Mobile navigation button */
+
+.menu-toggle {
+  display: none;
+
+  padding: 9px;
+  background: none;
+  border: 1px solid #647276;
+  border-radius: 3px;
+}
+
+.menu-toggle span:not(.sr-only) {
+  display: block;
+  width: 22px;
+  height: 2px;
+  margin: 4px;
+  background: white;
+}
+
+/* ========================================
+   4. HOMEPAGE HERO BANNER
+======================================== */
+
+.hero-banner {
+  position: relative;
+  isolation: isolate;
+
+  min-height: 680px;
+  padding: 75px 28px;
+
+  display: grid;
+  place-items: center;
+
+  overflow: hidden;
+  text-align: center;
+
+  background-color: var(--deep);
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(13, 27, 31, .80),
+      rgba(13, 27, 31, .48),
+      rgba(13, 27, 31, .76)
+    ),
+    url('../images/book-banner.png');
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  color: white;
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 1;
+
+  width: min(100%, 1050px);
+  margin: auto;
+  padding: 45px 25px;
+}
+
+/* Banner introduction */
+
+.hero-overlay .eyebrow {
+  margin: 0 0 28px;
+
+  color: #e5c58b;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+}
+
+/* Main title */
+
+.hero-overlay h1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  margin: 0 0 25px;
+
+  font-family: var(--serif);
+  font-size: clamp(44px, 6vw, 76px);
+  font-weight: 600;
+  line-height: 1.12;
+
+  color: white;
+
+  text-shadow: 0 3px 14px rgba(0, 0, 0, .85);
+}
+
+.hero-title-top {
+  display: block;
+
+  font-size: clamp(42px, 6vw, 76px);
+  letter-spacing: -.035em;
+}
+
+.hero-title-middle {
+  display: block;
+
+  margin: 10px 0;
+
+  font-size: clamp(28px, 3.5vw, 43px);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.hero-title-main {
+  display: block;
+
+  color: #e7c078;
+
+  font-size: clamp(60px, 9vw, 112px);
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.05;
+
+  text-shadow:
+    0 3px 12px rgba(0, 0, 0, .9),
+    0 0 25px rgba(0, 0, 0, .3);
+}
+
+/* Decorative divider */
+
+.hero-divider {
+  width: min(240px, 45%);
+  height: 3px;
+  margin: 28px auto;
+
+  background: var(--gold);
+}
+
+/* Banner subtitle */
+
+.hero-subtitle {
+  max-width: 760px;
+  margin: 0 auto 34px;
+
+  color: #fff;
+
+  font-family: var(--serif);
+  font-size: clamp(19px, 2vw, 25px);
+  font-weight: 600;
+  line-height: 1.55;
+
+  text-shadow: 0 2px 9px rgba(0, 0, 0, .95);
+}
+
+/* Banner button */
+
+.hero-banner .button-light {
+  padding: 15px 28px;
+
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  color: var(--deep);
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+
+  transition:
+    background .2s ease,
+    color .2s ease;
+}
+
+.hero-banner .button-light:hover {
+  background: #f0d9a9;
+  border-color: #f0d9a9;
+  color: var(--deep);
+}
+
+/* ========================================
+   5. BUTTONS AND SHARED ELEMENTS
+======================================== */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 13px 22px;
+
+  background: var(--deep);
+  border: 1px solid var(--deep);
+  color: white;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+
+  text-decoration: none;
+}
+
+.button-light {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--deep);
+}
+
+.eyebrow {
+  margin: 0 0 18px;
+
+  color: var(--gold);
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}
+
+.content-width {
+  width: min(var(--max), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+/* ========================================
+   6. HOMEPAGE INTRODUCTION
+======================================== */
+
+.intro-section {
+  max-width: 820px;
+  padding: 100px 0 108px;
+}
+
+.intro-section h2,
+.feature-grid h2,
+.next-reading h2,
+.contents-lead h2 {
+  margin: 0 0 22px;
+
+  font-family: var(--serif);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.intro-section > p:not(.eyebrow),
+.feature-grid > p,
+.next-reading p,
+.contents-lead p {
+  color: #566467;
+  font-size: 17px;
+}
+
+.home-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 26px;
+
+  margin-top: 30px;
+}
+
+.text-link {
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ========================================
+   7. FEATURE SECTION
+======================================== */
+
+.feature-band {
+  padding: 76px 0;
+  background: #eae7de;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+/* ========================================
+   8. NEXT READING SECTION
+======================================== */
+
+.next-reading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+
+  padding: 80px 0;
+}
+
+/* ========================================
+   9. PAGE HEADERS
+======================================== */
+
+.page-hero,
+.reading-header {
+  padding: 75px 24px 68px;
+
+  background: #eae7de;
+  text-align: center;
+}
+
+.page-hero h1,
+.reading-header h1 {
+  margin: 0;
+
+  color: var(--deep);
+
+  font-family: var(--serif);
+  font-size: clamp(40px, 5vw, 62px);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.page-hero > p:last-child,
+.reading-subtitle {
+  max-width: 650px;
+  margin: 15px auto 0;
+  color: #59676a;
+}
+
+.reading-subtitle {
+  font-family: var(--serif);
+  font-size: 21px;
+}
+
+/* ========================================
+   10. TABLE OF CONTENTS
+======================================== */
+
+.contents-wrap {
+  padding: 72px 0 100px;
+}
+
+.contents-lead {
+  max-width: 700px;
+  margin: 0 auto 46px;
+  text-align: center;
+}
+
+.contents-lead h2 {
+  font-size: 35px;
+}
+
+.contents-list {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0;
+
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.contents-list li {
+  border-bottom: 1px solid var(--line);
+}
+
+.contents-list a {
+  display: grid;
+  grid-template-columns: 130px 1fr 28px;
+  align-items: center;
+  gap: 18px;
+
+  padding: 21px 10px;
+
+  text-decoration: none;
+  transition:
+    padding .2s ease,
+    background .2s ease;
+}
+
+.contents-list a:hover {
+  padding-left: 18px;
+  background: #efede6;
+}
+
+.chapter-number {
+  color: #8e7853;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.chapter-name {
+  font-family: var(--serif);
+  font-size: 20px;
+}
+
+.chapter-arrow {
+  color: #9b875f;
+  font-size: 20px;
+  text-align: right;
+}
+
+/* ========================================
+   11. READING PAGES
+======================================== */
+
+.prose {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 66px 24px 50px;
+
+  color: #303b3d;
+
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.95;
+}
+
+.prose p {
+  margin: 0 0 1.45em;
+}
+
+.prose a {
+  color: #78613b;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.prose ul {
+  font-family: var(--sans);
+  font-size: 15px;
+}
+
+/* ========================================
+   12. CHAPTER PAGINATION
+======================================== */
+
+.chapter-pagination {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 15px;
+
+  max-width: 900px;
+  margin: 0 auto 90px;
+  padding: 23px 24px;
+
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.chapter-pagination a {
+  text-decoration: none;
+}
+
+.chapter-pagination a:last-child {
+  text-align: right;
+}
+
+.chapter-pagination span {
+  display: block;
+
+  color: var(--muted);
+
+  font-size: 10px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.chapter-pagination strong {
+  font-size: 13px;
+}
+
+.all-contents {
+  color: #78613b;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+/* ========================================
+   13. FOOTER
+======================================== */
+
+.site-footer {
+  padding: 62px max(5vw, 24px) 22px;
+
+  background: var(--deep);
+  color: #ecebe5;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 65px;
+
+  max-width: var(--max);
+  margin: 0 auto;
+  padding-bottom: 48px;
+}
+
+.brand-footer {
+  display: inline-block;
+  max-width: 350px;
+}
+
+.footer-brand p {
+  max-width: 390px;
+  color: #b9c2bf;
+  font-size: 13px;
+}
+
+.footer-brand .footer-author {
+  color: var(--gold);
+}
+
+.footer-nav h2 {
+  margin: 0 0 16px;
+
+  color: var(--gold);
+
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(100px, 1fr));
+  gap: 10px 18px;
+}
+
+.footer-links a {
+  color: #e3e5df;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--gold);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+
+  max-width: var(--max);
+  margin: 0 auto;
+  padding-top: 17px;
+
+  border-top: 1px solid #ffffff2c;
+
+  color: #aeb9b7;
+  font-size: 11px;
+}
+
+.footer-bottom a {
+  text-decoration: none;
+}
+
+/* ========================================
+   14. SITEMAP
+======================================== */
+
+.sitemap-links {
+  columns: 2;
+  padding-left: 20px;
+}
+
+.sitemap-links li {
+  margin: 8px 0;
+}
+
+/* ========================================
+   15. TABLET RESPONSIVE LAYOUT
+======================================== */
+
+@media (max-width: 820px) {
+
+  .site-header {
+    padding: 16px 22px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+
+    padding: 14px 24px 24px;
+
+    background: var(--deep);
+  }
+
+  .primary-nav.is-open {
+    display: flex;
+  }
+
+  .primary-nav a {
+    padding: 13px 0;
+    border-top: 1px solid #ffffff20;
+  }
+
+  .hero-banner {
+    min-height: 600px;
+    padding: 65px 22px;
+    background-position: center;
+  }
+
+  .hero-overlay {
+    padding: 35px 15px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .next-reading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+/* ========================================
+   16. MOBILE RESPONSIVE LAYOUT
+======================================== */
+
+@media (max-width: 560px) {
+
+  /* Header */
+
+  .brand {
+    max-width: 245px;
+    font-size: 12px;
+  }
+
+  /* Homepage banner */
+
+  .hero-banner {
+    min-height: 540px;
+    padding: 55px 15px;
+    background-position: center;
+  }
+
+  .hero-overlay {
+    padding: 25px 8px;
+  }
+
+  .hero-overlay .eyebrow {
+    margin-bottom: 22px;
+    font-size: 10px;
+    letter-spacing: .16em;
+  }
+
+  .hero-title-top {
+    font-size: clamp(35px, 10vw, 48px);
+  }
+
+  .hero-title-middle {
+    font-size: clamp(23px, 6vw, 30px);
+    letter-spacing: .14em;
+  }
+
+  .hero-title-main {
+    font-size: clamp(48px, 13vw, 65px);
+  }
+
+  .hero-divider {
+    margin: 22px auto;
+  }
+
+  .hero-subtitle {
+    margin-bottom: 27px;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  /* Homepage content */
+
+  .intro-section {
+    padding: 72px 0;
+  }
+
+  .content-width {
+    width: min(var(--max), calc(100% - 38px));
+  }
+
+  /* Table of contents */
+
+  .contents-list a {
+    grid-template-columns: 86px 1fr 18px;
+    gap: 10px;
+    padding: 17px 4px;
+  }
+
+  .chapter-name {
+    font-size: 17px;
+  }
+
+  .chapter-number {
+    font-size: 8px;
+  }
+
+  /* Page headers */
+
+  .page-hero,
+  .reading-header {
+    padding: 62px 20px;
+  }
+
+  /* Reading pages */
+
+  .prose {
+    padding: 45px 22px 35px;
+    font-size: 17px;
+    line-height: 1.85;
+  }
+
+  /* Chapter pagination */
+
+  .chapter-pagination {
+    grid-template-columns: 1fr 1fr;
+    margin: 0 18px 65px;
+  }
+
+  .all-contents {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    padding-bottom: 8px;
+    text-align: center;
+  }
+
+  .chapter-pagination a:last-child {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  /* Footer */
+
+  .footer-links {
+    grid-template-columns: repeat(2, minmax(100px, 1fr));
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+  /* Sitemap */
+
+  .sitemap-links {
+    columns: 1;
+  }
+}
