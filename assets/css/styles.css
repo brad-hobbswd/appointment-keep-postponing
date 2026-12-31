@@ -580,6 +580,20 @@ button:focus-visible {
   font-size: 15px;
 }
 
+
+/* Scripture references receive a distinct, reverent emphasis. */
+.prose .scripture-reference {
+  display: inline-block;
+  color: #80602d;
+  font-family: var(--sans);
+  font-size: .86em;
+  font-weight: 750;
+  letter-spacing: .015em;
+  white-space: nowrap;
+  border-bottom: 1px solid rgba(128, 96, 45, .45);
+  padding: 0 .08em .04em;
+}
+
 /* ========================================
    12. CHAPTER PAGINATION
 ======================================== */
